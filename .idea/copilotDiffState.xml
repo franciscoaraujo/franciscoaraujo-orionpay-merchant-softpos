@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="/ApiConfig (snapshot).kt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/ApiConfig (snapshot).kt" />
+              <option name="originalContent" value="package orionpay.maquinha_simulate.config&#10;&#10;/**&#10; * Centralização das configurações de rede para facilitar a troca de IPs e portas.&#10; */&#10;object ApiConfig {&#10;    &#10;    private const val API_HOST = &quot;192.168.15.187&quot;&#10;    private const val API_PORT = &quot;8080&quot;&#10;    &#10;    const val BASE_URL = &quot;http://$API_HOST:$API_PORT&quot;&#10;    const val API_V1_BASE = &quot;$BASE_URL/api/v1&quot;&#10;    &#10;    // Endpoints específicos&#10;    const val LOGIN_URL = &quot;$BASE_URL/api/auth/login&quot;&#10;    const val TRANSACTIONS_AUTHORIZE = &quot;$API_V1_BASE/transactions/authorize&quot;&#10;    const val TRANSACTIONS_SEND_EMAIL = &quot;$API_V1_BASE/transactions/{transactionId}/send-email&quot;&#10;    &#10;    // Configurações padrão&#10;    const val MERCHANT_ID = &quot;3f90ed27-6eca-4bf6-a4e1-607ac55ea73b&quot;&#10;&#10;    // Credenciais de Autenticação&#10;    const val AUTH_EMAIL = &quot;admin@orionpay.com.br&quot;&#10;    const val AUTH_PASSWORD = &quot;password123&quot;&#10;&#10;    // Configurações de Timeout (em milissegundos)&#10;    const val CONNECT_TIMEOUT = 20_000&#10;    const val READ_TIMEOUT = 30_000&#10;}&#10;" />
+              <option name="updatedContent" value="package orionpay.maquinha_simulate.config&#10;&#10;/**&#10; * Centralização das configurações de rede para facilitar a troca de IPs e portas.&#10; */&#10;object ApiConfig {&#10;    &#10;    private const val API_HOST = &quot;192.168.15.187&quot;&#10;    private const val API_PORT = &quot;8080&quot;&#10;    &#10;    const val BASE_URL = &quot;http://$API_HOST:$API_PORT&quot;&#10;    const val API_V1_BASE = &quot;$BASE_URL/api/v1&quot;&#10;    &#10;    // Endpoints específicos&#10;    const val LOGIN_URL = &quot;$BASE_URL/api/auth/login&quot;&#10;    const val TRANSACTIONS_AUTHORIZE = &quot;$API_V1_BASE/transactions/authorize&quot;&#10;    const val TRANSACTIONS_SEND_EMAIL = &quot;$API_V1_BASE/transactions/{transactionId}/send-email&quot;&#10;    &#10;    // Configurações padrão&#10;    const val MERCHANT_ID = &quot;3f90ed27-6eca-4bf6-a4e1-607ac55ea73b&quot;&#10;&#10;    // Credenciais de Autenticação&#10;    const val AUTH_EMAIL = &quot;admin@orionpay.com.br&quot;&#10;    const val AUTH_PASSWORD = &quot;admin123&quot;&#10;&#10;    // Configurações de Timeout (em milissegundos)&#10;    const val CONNECT_TIMEOUT = 20_000&#10;    const val READ_TIMEOUT = 30_000&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
