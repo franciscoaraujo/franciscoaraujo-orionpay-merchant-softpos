@@ -1,4 +1,4 @@
-# OrionPay - Maquinha Simulate
+# OrionPay - SoftPOS Simulate
 
 Simulador de terminal de pagamentos (POS) Android com suporte a leitura de cartões via NFC (EMV) e integração com gateway de pagamentos.
 
